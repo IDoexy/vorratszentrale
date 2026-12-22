@@ -1,0 +1,9 @@
+{
+  "name": "Vorratszentrale",
+  "short_name": "Vorräte",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f1eb",
+  "theme_color": "#f4f1eb",
+  "description": "Deine persönliche Vorratsverwaltung"
+}
