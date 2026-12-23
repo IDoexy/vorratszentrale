@@ -2,8 +2,13 @@
   "name": "Vorratszentrale",
   "short_name": "Vorräte",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#f4f1eb",
   "theme_color": "#f4f1eb",
-  "description": "Deine persönliche Vorratsverwaltung"
+  "description": "Deine persönliche Vorratsverwaltung",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
 }
